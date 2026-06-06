@@ -1,0 +1,1 @@
+# field_training_platform_ready
